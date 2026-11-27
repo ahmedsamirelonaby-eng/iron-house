@@ -1,0 +1,569 @@
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 992px) {
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero-content h1 {
+        font-size: 46px;
+    }
+
+    .about {
+        gap: 35px;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .programs-container,
+    .trainers-container,
+    .membership-container,
+    .testimonials-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .statistics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* NAVBAR TABLET */
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        grid-template-columns: 1fr auto;
+        grid-template-areas:
+            "logo button"
+            "links links";
+        row-gap: 20px;
+    }
+
+    .logo {
+        grid-area: logo;
+    }
+
+    .nav-links {
+        grid-area: links;
+        justify-self: center;
+        gap: 20px;
+    }
+
+    .join-btn {
+        grid-area: button;
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        grid-template-columns: 1fr auto;
+        row-gap: 18px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        grid-column: 1 / -1;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px 20px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .join-btn {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        min-height: 550px;
+        padding: 70px 6%;
+        background-position: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+
+    /* ABOUT */
+
+    .about {
+        grid-template-columns: 1fr;
+        padding: 70px 6%;
+        gap: 35px;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+    }
+
+    .about-image {
+        height: 320px;
+    }
+
+
+    /* SECTION HEADINGS */
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+
+    /* PROGRAMS, TRAINERS, MEMBERSHIP, TESTIMONIALS */
+
+    .programs-container,
+    .trainers-container,
+    .membership-container,
+    .testimonials-container {
+        grid-template-columns: 1fr;
+    }
+
+    .programs,
+    .trainers,
+    .membership,
+    .testimonials {
+        padding: 70px 6%;
+    }
+
+    .membership-card.featured {
+        transform: none;
+    }
+
+
+    /* STATISTICS */
+
+    .statistics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 15px;
+        padding: 50px 6%;
+    }
+
+    .stat-item h3 {
+        font-size: 30px;
+    }
+
+
+    /* CTA */
+
+    .cta {
+        padding: 70px 6%;
+    }
+
+    .cta-content {
+        padding: 60px 20px;
+    }
+
+    .cta-content h2 {
+        font-size: 32px;
+    }
+
+    .cta-description {
+        font-size: 14px;
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+        padding: 55px 6% 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-links {
+        gap: 12px 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about-content h2,
+    .section-heading h2,
+    .cta-content h2 {
+        font-size: 27px;
+    }
+
+    .statistics {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-item h3 {
+        font-size: 34px;
+    }
+
+    .program-image {
+        height: 200px;
+    }
+
+    .trainer-image {
+        height: 300px;
+    }
+
+    .footer-container {
+        gap: 35px;
+    }
+
+}
+
+/* ABOUT PAGE RESPONSIVE */
+
+/* TABLET */
+@media (max-width: 992px) {
+
+    .our-story {
+        gap: 35px;
+    }
+
+    .story-content h2 {
+        font-size: 32px;
+    }
+
+    .mission-vision {
+        gap: 20px;
+    }
+
+    .values-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .page-hero {
+        min-height: 350px;
+        padding: 70px 6%;
+    }
+
+    .page-hero-content h1 {
+        font-size: 36px;
+    }
+
+    .our-story {
+        grid-template-columns: 1fr;
+        padding: 70px 6%;
+        gap: 35px;
+    }
+
+    .story-image {
+        height: 320px;
+    }
+
+    .story-content h2 {
+        font-size: 30px;
+    }
+
+    .mission-vision {
+        grid-template-columns: 1fr;
+        padding: 0 6% 70px;
+    }
+
+    .mission-card {
+        padding: 30px;
+    }
+
+    .core-values {
+        padding: 70px 6%;
+    }
+
+    .values-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+
+    .page-hero-content h1 {
+        font-size: 30px;
+    }
+
+    .story-content h2 {
+        font-size: 27px;
+    }
+
+}
+
+/* PROGRAMS PAGE RESPONSIVE */
+
+@media (max-width: 992px) {
+    .detail-card {
+        gap: 25px;
+    }
+
+    .detail-content {
+        padding: 25px;
+    }
+
+    .detail-content h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .program-intro {
+        padding: 60px 6% 20px;
+    }
+
+    .program-details {
+        padding: 20px 6% 70px;
+    }
+
+    .detail-card {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin-bottom: 35px;
+    }
+
+    .detail-image {
+        min-height: 280px;
+    }
+
+    .detail-card.reverse .detail-image,
+    .detail-card.reverse .detail-content {
+        order: initial;
+    }
+
+    .detail-content {
+        padding: 30px 25px;
+    }
+
+    .detail-content h2 {
+        font-size: 24px;
+    }
+}
+
+/* TRAINERS PAGE RESPONSIVE */
+
+@media (max-width: 992px) {
+
+    .profile-card {
+        grid-template-columns: 280px 1fr;
+        gap: 25px;
+    }
+
+    .profile-content h3 {
+        font-size: 22px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .trainers-intro {
+        padding: 60px 6% 20px;
+    }
+
+    .trainer-profiles {
+        padding: 20px 6% 60px;
+    }
+
+    .profile-card {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .profile-image {
+        height: 320px;
+    }
+
+    .profile-content h3 {
+        font-size: 22px;
+    }
+
+    .trainer-cta {
+        padding: 20px 6% 70px;
+    }
+
+}
+
+/* MEMBERSHIP PAGE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .membership-intro {
+        padding: 60px 6% 20px;
+    }
+
+    .membership-page-plans {
+        padding: 20px 6% 70px;
+    }
+
+    .membership-page-plans .membership-container {
+        grid-template-columns: 1fr;
+    }
+
+    .membership-page-plans .membership-card.featured {
+        transform: none;
+    }
+
+    .membership-cta {
+        padding: 0 6% 70px;
+    }
+
+}
+
+/* ================================
+   CONTACT PAGE RESPONSIVE
+================================ */
+
+@media (max-width: 992px) {
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .contact-section {
+        padding: 70px 6%;
+    }
+
+    .contact-intro h2 {
+        font-size: 30px;
+    }
+
+    .contact-info,
+    .contact-form-container {
+        padding: 30px 22px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .contact-intro h2 {
+        font-size: 26px;
+    }
+
+    .contact-info,
+    .contact-form-container {
+        padding: 25px 18px;
+    }
+
+    .contact-item {
+        gap: 14px;
+    }
+
+}
+
+/* ================================
+   JOIN PAGE RESPONSIVE
+================================ */
+
+@media (max-width: 992px) {
+
+    .join-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .join-section {
+        padding: 70px 6%;
+    }
+
+    .join-intro h2 {
+        font-size: 30px;
+    }
+
+    .join-form-container {
+        padding: 30px 22px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .join-intro h2 {
+        font-size: 26px;
+    }
+
+    .join-plan-card {
+        padding: 20px;
+    }
+
+    .join-plan-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .join-form-container {
+        padding: 25px 18px;
+    }
+
+}
